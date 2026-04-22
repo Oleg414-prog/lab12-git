@@ -1,0 +1,39 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+# Logs
+*.log
+
+# Local settings
+local_settings.py
+
+# Database
+db.sqlite3
+db.sqlite3-journal
+
+# Media and static
+media/
+staticfiles/
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# System files
+*.swp
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.override.yml

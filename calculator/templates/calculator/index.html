@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Калькулятор</title>
+</head>
+<body>
+    <h1>Калькулятор</h1>
+
+    <form method="post">
+        {% csrf_token %}
+        <input type="number" step="any" name="num1" required>
+        <select name="operation">
+            <option value="+">+</option>
+            <option value="-">-</option>
+            <option value="*">*</option>
+            <option value="/">/</option>
+        </select>
+        <input type="number" step="any" name="num2" required>
+        <button type="submit">Вычислить</button>
+    </form>
+
+    {% if result is not None %}
+        <h2>Результат: {{ result }}</h2>
+    {% endif %}
+
+    <h2>История вычислений</h2>
+    <ul>
+        {% for item in history %}
+            <li>{{ item }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
